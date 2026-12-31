@@ -1,0 +1,258 @@
+{
+  "manifestFormat": "MCU-BSP-SBOM-Manifest",
+  "manifestVersion": "1.0",
+  "serialNumber": "urn:uuid:0686d558-0a3d-4476-820e-398baaf006a0",
+  "createdAt": "2026-12-30T09:18:40.019602Z",
+  "bsp": {
+    "name": "CM2U51BSP",
+    "version": "25bd6a55",
+    "releaseIdentifierSource": "git describe --tags --always --long --abbrev=8 --dirty",
+    "gitDescribe": "25bd6a55",
+    "gitCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "sourceTreeState": "dirty",
+    "scanSourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "generationCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "releaseCommit": null,
+    "distributionCommit": null,
+    "repositoryArtifactState": "current source-review artifacts; release and distribution are not asserted"
+  },
+  "sbomPackage": {
+    "name": "MCU BSP SBOM Package",
+    "format": "CycloneDX",
+    "formatVersion": "1.6",
+    "contains": [
+      "Product SBOM",
+      "Test Sample SBOM"
+    ]
+  },
+  "sboms": [
+    {
+      "fileName": "CM2U51BSP_Product_SBOM_cdx.json",
+      "sbomType": "Product SBOM",
+      "bomFormat": "CycloneDX",
+      "specVersion": "1.6",
+      "serialNumber": "urn:uuid:8a97ef8d-57a4-432d-9091-bd288f18e28b",
+      "sbomVersion": 1,
+      "generatedTimestamp": "2026-12-30T17:10:37+08:00",
+      "metadataComponent": {
+        "bomRef": "8f8a10707b4fbda7",
+        "type": "library",
+        "name": "MCU Driver",
+        "version": "25bd6a5",
+        "properties": [
+          {
+            "name": "bsp:sbom-category",
+            "value": "product"
+          },
+          {
+            "name": "bsp:scope",
+            "value": "Components included in, linked with, deployed to, or reasonably expected to be integrated into final product firmware/software."
+          },
+          {
+            "name": "bsp:scope-policy-file",
+            "value": "product-scope.yaml"
+          },
+          {
+            "name": "bsp:runtime-scope",
+            "value": "true"
+          },
+          {
+            "name": "bsp:included-in-product-firmware",
+            "value": "true"
+          },
+          {
+            "name": "bsp:third-party-components",
+            "value": "none identified in product scope based on the defined Product SBOM scope policy"
+          },
+          {
+            "name": "bsp:product-scope-include-path",
+            "value": "Library/CMSIS"
+          },
+          {
+            "name": "bsp:product-scope-include-path",
+            "value": "Library/Device"
+          },
+          {
+            "name": "bsp:product-scope-include-path",
+            "value": "Library/LCDLib"
+          },
+          {
+            "name": "bsp:product-scope-include-path",
+            "value": "Library/StdDriver"
+          },
+          {
+            "name": "bsp:product-scope-exclude-path",
+            "value": "Document/"
+          },
+          {
+            "name": "bsp:product-scope-exclude-path",
+            "value": "SampleCode/"
+          },
+          {
+            "name": "bsp:product-scope-exclude-path",
+            "value": "Library/CMSIS/Documentation/"
+          },
+          {
+            "name": "bsp:product-scope-exclude-path",
+            "value": "Library/CMSIS/Core/Test/"
+          },
+          {
+            "name": "bsp:product-scope-exclude-path",
+            "value": "Library/Device/Nuvoton/CM2U51/Source/GCC/_syscalls.c"
+          },
+          {
+            "name": "bsp:product-scope-exclude-path",
+            "value": "Library/Device/Nuvoton/CM2U51/Source/GCC/semihosting.h"
+          }
+        ]
+      },
+      "scope": "Components included in, linked with, deployed to, or reasonably expected to be integrated into final product firmware/software.",
+      "isProductRuntimeScope": true,
+      "componentSummary": {
+        "componentCount": 5,
+        "componentCountByType": {
+          "library": 5
+        },
+        "applicationNames": [],
+        "fileComponentCount": 0,
+        "fileComponentWithHashCount": 0
+      },
+      "hash": {
+        "algorithm": "SHA-256",
+        "value": "b3cf9f8d37a49699a6f1c0bfc4b8f064fa824afa7b2f845f7eb20c67612004ef"
+      }
+    },
+    {
+      "fileName": "CM2U51BSP_TestSample_SBOM_cdx.json",
+      "sbomType": "Test Sample SBOM",
+      "bomFormat": "CycloneDX",
+      "specVersion": "1.6",
+      "serialNumber": "urn:uuid:daa1bc65-784f-4e13-9283-c387ccc56f2b",
+      "sbomVersion": 1,
+      "generatedTimestamp": "2026-12-30T17:10:45+08:00",
+      "metadataComponent": {
+        "bomRef": "c8eaa6d3269cb586",
+        "type": "application",
+        "name": "MCU Test Sample",
+        "version": "25bd6a5",
+        "properties": [
+          {
+            "name": "bsp:sbom-category",
+            "value": "test-sample"
+          },
+          {
+            "name": "bsp:scope",
+            "value": "Components used only for examples, demonstrations, validation, host-side utilities, or testing; not included in product runtime unless explicitly integrated by the user."
+          },
+          {
+            "name": "bsp:scope-policy-file",
+            "value": "test-sample-scope.yaml"
+          },
+          {
+            "name": "bsp:runtime-scope",
+            "value": "false"
+          },
+          {
+            "name": "bsp:included-in-product-firmware",
+            "value": "false"
+          },
+          {
+            "name": "bsp:test-sample-scope-include-path",
+            "value": "SampleCode/"
+          },
+          {
+            "name": "bsp:test-sample-scope-include-path",
+            "value": "ThirdParty/"
+          },
+          {
+            "name": "bsp:test-sample-scope-exclude-path",
+            "value": "Document/"
+          },
+          {
+            "name": "bsp:test-sample-scope-exclude-path",
+            "value": "Library/"
+          }
+        ]
+      },
+      "scope": "Components used only for examples, demonstrations, validation, host-side utilities, or testing; not included in product runtime unless explicitly integrated by the user.",
+      "isProductRuntimeScope": false,
+      "componentSummary": {
+        "componentCount": 4,
+        "componentCountByType": {
+          "application": 1,
+          "firmware": 2,
+          "library": 1
+        },
+        "applicationNames": [
+          "CM2U51 SampleCode"
+        ],
+        "fileComponentCount": 0,
+        "fileComponentWithHashCount": 0
+      },
+      "hash": {
+        "algorithm": "SHA-256",
+        "value": "0999b9ab9b7e8e1c12920708169963aa173133e6b5d1b2a7a13a7977520202cb"
+      },
+      "relationshipToProductSbom": {
+        "usesProductComponents": true,
+        "productSbomFile": "CM2U51BSP_Product_SBOM_cdx.json",
+        "description": "Test sample firmware may be built using MCU Driver components described in the Product SBOM. These product components are not duplicated in the Test Sample SBOM."
+      }
+    }
+  ],
+  "scopeRule": {
+    "productSbom": "Use as the primary SBOM for product vulnerability assessment and CRA product component transparency.",
+    "testSampleSbom": "Use only when sample, demo, validation, or test-only components are reused, executed, distributed, or integrated by the customer.",
+    "separationRationale": "Product and Test Sample SBOMs are kept separate to avoid treating test/sample utilities as product runtime dependencies."
+  },
+  "customerGuidance": [
+    "Use the Product SBOM as the primary input for product vulnerability assessment.",
+    "Review the Test Sample SBOM only when the corresponding sample/demo/test components are used or redistributed.",
+    "Components in the Test Sample SBOM are not considered product firmware/runtime dependencies unless explicitly integrated by the user."
+  ],
+  "notes": [
+    "These are repository current source-review artifacts, not a formal release or distribution package.",
+    "Product zero matches remain identity-limited and do not assert a clean security assessment.",
+    "Five FreeRTOS scanner range matches remain not_assessed/pending without VEX or approval.",
+    "PSIRT, OSS/Legal, and reproducible FMC build/link/runtime decisions remain fail-closed release blockers."
+  ],
+  "generationTools": [
+    {
+      "name": "SBOM Generator",
+      "version": "0.2.0"
+    },
+    {
+      "name": "Syft",
+      "version": "1.45.1"
+    },
+    {
+      "name": "CycloneDX CLI",
+      "version": "0.32.0+0ed788d25c13cef9e9a3029603f6b708e3279390"
+    },
+    {
+      "name": "grype",
+      "version": "grype 0.120.1"
+    },
+    {
+      "name": "sbom-checker",
+      "version": "1.0.0"
+    }
+  ],
+  "lifecycle": {
+    "state": "current-source-review",
+    "scanSourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "generationCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "releaseCommit": null,
+    "distributionCommit": null,
+    "formalR48SourceUnchanged": true
+  },
+  "artifactDistribution": {
+    "scanSourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "generationCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "futureReleaseCommit": null,
+    "futureDistributionCommit": null,
+    "formalReleaseId": null,
+    "formalSvnRevision": null,
+    "policy": "Repository current/source-review artifacts only; release and distribution commits remain null."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "components": [
+    {
+      "type": "firmware",
+      "bom-ref": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=keil",
+      "group": "Nuvoton",
+      "name": "CM2U51 FMC_IAP LDROM Firmware - Keil",
+      "version": "25bd6a55",
+      "scope": "required",
+      "author": "Nuvoton Technology Corp.",
+      "supplier": {
+        "name": "Nuvoton Technology Corp."
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8174a77f0068f5a87164ffdd10cbe42634f6aa07115753b4c473d7dc67505241"
+        }
+      ],
+      "purl": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=keil",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "src_path",
+          "value": "SampleCode/StdDriver/FMC_IAP"
+        },
+        {
+          "name": "artifact_size_bytes",
+          "value": "2704"
+        },
+        {
+          "name": "integration",
+          "value": "sample_firmware_binary"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party-build-artifact"
+        },
+        {
+          "name": "bsp:source-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-status",
+          "value": "identified"
+        },
+        {
+          "name": "bsp:relationship-evidence",
+          "value": "SampleCode/StdDriver/FMC_IAP/KEIL/ap_image.s; SampleCode/StdDriver/FMC_IAP/KEIL/fmc_ap_main.uvprojx"
+        },
+        {
+          "name": "bsp:evidence-file",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:binary-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-source",
+          "value": "manual-build-closure-review"
+        },
+        {
+          "name": "bsp:binary-license-evidence",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:path",
+          "value": "SampleCode/StdDriver/FMC_IAP/KEIL/obj/fmc_ld_iap.bin"
+        },
+        {
+          "name": "bsp:toolchain",
+          "value": "Keil"
+        },
+        {
+          "name": "bsp:version-basis",
+          "value": "BSP source release identity; toolchain is a PURL qualifier"
+        },
+        {
+          "name": "bsp:source-commit",
+          "value": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6"
+        },
+        {
+          "name": "bsp:build-link-runtime-evidence",
+          "value": "Document/SBOM/components/TestSampleView/fmc-build-link-runtime-evidence.json"
+        },
+        {
+          "name": "bsp:runtime-verification-status",
+          "value": "not-reproduced; release blocker"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "SampleCode/StdDriver/FMC_IAP/KEIL/obj/fmc_ld_iap.bin"
+          }
+        ]
+      }
+    },
+    {
+      "type": "firmware",
+      "bom-ref": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=gcc",
+      "group": "Nuvoton",
+      "name": "CM2U51 FMC_IAP LDROM Firmware - GCC",
+      "version": "25bd6a55",
+      "scope": "required",
+      "author": "Nuvoton Technology Corp.",
+      "supplier": {
+        "name": "Nuvoton Technology Corp."
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b45a1ccb8981686794e456f272d8fd702e74cbef0d15d09160651c70f2e6fd01"
+        }
+      ],
+      "purl": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=gcc",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "src_path",
+          "value": "SampleCode/StdDriver/FMC_IAP"
+        },
+        {
+          "name": "artifact_size_bytes",
+          "value": "2780"
+        },
+        {
+          "name": "integration",
+          "value": "sample_firmware_binary"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party-build-artifact"
+        },
+        {
+          "name": "bsp:source-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-status",
+          "value": "identified"
+        },
+        {
+          "name": "bsp:relationship-evidence",
+          "value": "SampleCode/StdDriver/FMC_IAP/VSCode/FMC_IAP_APROM/ap_image_gcc.S; SampleCode/StdDriver/FMC_IAP/VSCode/FMC_IAP_LDROM/FMC_IAP_LDROM.cproject.yml"
+        },
+        {
+          "name": "bsp:evidence-file",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:binary-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-source",
+          "value": "manual-build-closure-review"
+        },
+        {
+          "name": "bsp:binary-license-evidence",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:path",
+          "value": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin"
+        },
+        {
+          "name": "bsp:toolchain",
+          "value": "GCC"
+        },
+        {
+          "name": "bsp:version-basis",
+          "value": "BSP source release identity; toolchain is a PURL qualifier"
+        },
+        {
+          "name": "bsp:source-commit",
+          "value": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6"
+        },
+        {
+          "name": "bsp:build-link-runtime-evidence",
+          "value": "Document/SBOM/components/TestSampleView/fmc-build-link-runtime-evidence.json"
+        },
+        {
+          "name": "bsp:runtime-verification-status",
+          "value": "not-reproduced; release blocker"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin"
+          }
+        ]
+      }
+    }
+  ]
+}

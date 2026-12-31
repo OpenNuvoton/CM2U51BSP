@@ -1,0 +1,29 @@
+{
+  "sourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+  "status": "BLOCKED",
+  "claimBoundary": "Repository metadata proves references to exact binary paths only; reproducible generation, link inclusion, and runtime execution are not proven.",
+  "artifacts": [
+    {
+      "toolchain": "Keil",
+      "artifact": {
+        "path": "SampleCode/StdDriver/FMC_IAP/KEIL/obj/fmc_ld_iap.bin",
+        "sha256": "8174a77f0068f5a87164ffdd10cbe42634f6aa07115753b4c473d7dc67505241",
+        "sizeBytes": 2704
+      },
+      "buildEvidence": "not available in repository",
+      "linkMapEvidence": "not available in repository",
+      "runtimeEvidence": "not available in repository"
+    },
+    {
+      "toolchain": "GCC",
+      "artifact": {
+        "path": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin",
+        "sha256": "b45a1ccb8981686794e456f272d8fd702e74cbef0d15d09160651c70f2e6fd01",
+        "sizeBytes": 2780
+      },
+      "buildEvidence": "not available in repository",
+      "linkMapEvidence": "not available in repository",
+      "runtimeEvidence": "not available in repository"
+    }
+  ]
+}

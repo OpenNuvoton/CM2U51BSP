@@ -1,0 +1,9 @@
+sbomType: Test Sample SBOM
+sourceCommit: 25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6
+include:
+  - path: SampleCode/
+  - path: ThirdParty/
+exclude:
+  - path: Document/
+  - path: Library/
+referenceResolution: every path and referenced evidence artifact must resolve; unresolved references fail

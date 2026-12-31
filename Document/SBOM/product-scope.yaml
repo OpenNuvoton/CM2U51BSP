@@ -1,0 +1,19 @@
+sbomType: Product SBOM
+sourceCommit: 25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6
+include:
+  - path: Library/CMSIS
+  - path: Library/Device
+  - path: Library/LCDLib
+  - path: Library/StdDriver
+exclude:
+  - path: Document/
+  - path: SampleCode/
+  - path: Library/CMSIS/Documentation/
+  - path: Library/CMSIS/Core/Test/
+  - path: Library/Device/Nuvoton/CM2U51/Source/GCC/_syscalls.c
+    inventory: excluded-source-inventory.json
+    decision: legal-review-required
+  - path: Library/Device/Nuvoton/CM2U51/Source/GCC/semihosting.h
+    inventory: excluded-source-inventory.json
+    decision: legal-review-required
+referenceResolution: every path and referenced evidence artifact must resolve; unresolved references fail

@@ -1,0 +1,149 @@
+{
+  "recipe": "sha256-path-nul-content-nul-v1",
+  "pathBase": "Library/Device",
+  "sourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+  "fileCount": 35,
+  "aggregateSha256": "33a14046c0d6ecc2561b97415d8160a40c7a938a1bd9d6f1e4cab98f35a8ba6e",
+  "files": [
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/CM2U51.h",
+      "sha256": "4c4d61183c7cfefab9cf6b8fd8a9aea7f17fd3046a95a6e440f3546f93e7c981"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/NuMicro.h",
+      "sha256": "2bae7bad4b17374a3df0cc4fcb8edd8f1efda196118872eeca652682483d5068"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/acmp_reg.h",
+      "sha256": "21283ec60fc34c1dc5cb8b41dee14be3772596feb542ed148dac5b582ece154a"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/adc_reg.h",
+      "sha256": "438be28810c20bc98845acf9dc5a608e749aecf658c787637f96aa917c9941f4"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/bpwm_reg.h",
+      "sha256": "c08b9a75fe99b94565ce923d9e222e24ab310bbcb5cc8b7a4335052f521b3a2a"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/clk_reg.h",
+      "sha256": "6fa5b68f5ca7d82312d12c3d00ff52610535d8cf10060ad44f4fa0b98430e4ce"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/crc_reg.h",
+      "sha256": "dd96d48ec90df825206bda9e45472d4bc9032b98f67add6b04fb368978b96275"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/crypto_reg.h",
+      "sha256": "4fc586dfe281a79d4d9afe92e0377118e65b55bbd853267e4583bce571dc87ac"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/fmc_reg.h",
+      "sha256": "d95a6d48ffb3ca52aac82029508ffe3995d9efd2672cf04e832209dbe124518c"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/gpio_reg.h",
+      "sha256": "eefba53d85d5bcc7f6d3a258bdf1dc50bf61181e6e00bc9d38e2741df3cf8f55"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/i2c_reg.h",
+      "sha256": "e01fc479dbadf43123ce5c4aeb26ab0e3870b5012c0a5e18fd3650922d2707a9"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/irqn.h",
+      "sha256": "f3e19eeab538eed26ea8f684f4fdf3f2d12e684b02365fe24b5981749f16ed9e"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/lcd_reg.h",
+      "sha256": "889c90fc982a4a9e293f2649171e412f5660fbfda0bcd4ef716034b27988eeb7"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/pdma_reg.h",
+      "sha256": "68233a4fe8e6db10e2638bbac1305573dacbe774ba2afeddfb619f4d5bd6bb81"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/pwm_reg.h",
+      "sha256": "4b1decab918c2ef4528a2632a533b7a3880c07c8286fe61adad90ee41add1f41"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/rtc_reg.h",
+      "sha256": "0503d0c4d72681ac468724e8256188485633e2357fc2b02c73501996e2c23fdb"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/spi_reg.h",
+      "sha256": "271a964da31c273f5c9f8ddda96c2cefc61583898a7cefa14af67581e63ce6c4"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/sys_reg.h",
+      "sha256": "910c573d00b20c04cd3d6e0b7de14e494dfe194989d4d71f831933ab99624e3f"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/system_CM2U51.h",
+      "sha256": "90f2cf37ccf19bd0905ee2982601120b00782c75ecedf84b67edd263f5ea3924"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/timer_reg.h",
+      "sha256": "71084951e75ca564729b4225435deb48b29991ae570bb1b3d0f8f7d6fd8d1351"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/uart_reg.h",
+      "sha256": "5b15f4ca2b87c68a4ad37cc2b1fc663b3bffdf92100274689a67d6d9a56c7ca8"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/ui2c_reg.h",
+      "sha256": "a08beabee37de43b9c275f9b8ef451bba9e44e4af73a09d73e7e3e800cb3f731"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/uspi_reg.h",
+      "sha256": "443a40cf47544c21d551e37f27e5561e3633d3a4ae5da13d4dcc446a8c2cd8bb"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/uuart_reg.h",
+      "sha256": "eecb17c03484b5301b98fd5a5adde86ef9d7b5699db64a03a7ee50291051dcea"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/wdt_reg.h",
+      "sha256": "59f9ecf5bb24dc24f0bb3c27385cb977090b126f189cd86238aa24c5d34f19d6"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Include/wwdt_reg.h",
+      "sha256": "0c2163109b7641b1d49a753cda0572356fbbe000b361ea59139b1c0dd248d8c3"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/ARM/APROM.sct",
+      "sha256": "6e9cf9e957b708d711eb3e5b1a011f06ba8cc95aef24cba9cde9d43b8a7d6524"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/ARM/LDROM.sct",
+      "sha256": "729a49b4b4ef693dfc1f27f2794e2f523a1a5ff0784aa867f0dbbfeacd07aeb3"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/ARM/startup_CM2U51.c",
+      "sha256": "ae66f65a751d67add8d31638346db308888a8e4687180762343ea02b46b57885"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/GCC/LDROM.ld",
+      "sha256": "ae8fbe07131b4be809a8ce7856f314f1c1533d33a955bdd9ffe8231749700608"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/GCC/gcc_arm.ld",
+      "sha256": "faf9240cde308a072e0636d765cef688664af3453aedc135ebf64257d2259dae"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/GCC/startup_CM2U51.S",
+      "sha256": "d17da1d54156b9d0e39600abce6391802775374e8e98bdee4ae3e8d87d9bec3a"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/IAR/startup_CM2U51.s",
+      "sha256": "00a6d7bea9c601ae6534362b62e9713ddf48c09df02c74f65857d24e4e376fd2"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/semihost.s",
+      "sha256": "52ba8d0e9cea2856868407c8a84b16e49469e91c99e42c8cc7ad270c5c746718"
+    },
+    {
+      "path": "Library/Device/Nuvoton/CM2U51/Source/system_CM2U51.c",
+      "sha256": "50273f5c4e97b5bef1875069a905d1750eddc9652a271d97c8db36ff39b2f126"
+    }
+  ]
+}

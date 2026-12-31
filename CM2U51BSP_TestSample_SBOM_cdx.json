@@ -1,0 +1,451 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:daa1bc65-784f-4e13-9283-c387ccc56f2b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-30T17:10:45+08:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "anchore",
+          "name": "syft",
+          "version": "1.45.1"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "c8eaa6d3269cb586",
+      "type": "application",
+      "name": "MCU Test Sample",
+      "version": "25bd6a5",
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      },
+      "purl": "pkg:generic/nuvoton/mcu-test-sample@25bd6a5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "bsp:sbom-category",
+          "value": "test-sample"
+        },
+        {
+          "name": "bsp:scope",
+          "value": "Components used only for examples, demonstrations, validation, host-side utilities, or testing; not included in product runtime unless explicitly integrated by the user."
+        },
+        {
+          "name": "bsp:scope-policy-file",
+          "value": "test-sample-scope.yaml"
+        },
+        {
+          "name": "bsp:runtime-scope",
+          "value": "false"
+        },
+        {
+          "name": "bsp:included-in-product-firmware",
+          "value": "false"
+        },
+        {
+          "name": "bsp:test-sample-scope-include-path",
+          "value": "SampleCode/"
+        },
+        {
+          "name": "bsp:test-sample-scope-include-path",
+          "value": "ThirdParty/"
+        },
+        {
+          "name": "bsp:test-sample-scope-exclude-path",
+          "value": "Document/"
+        },
+        {
+          "name": "bsp:test-sample-scope-exclude-path",
+          "value": "Library/"
+        }
+      ]
+    },
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "supplier": {
+      "name": "Nuvoton Technology Corp.",
+      "url": [
+        "https://www.nuvoton.com"
+      ]
+    },
+    "authors": [
+      {
+        "name": "Nuvoton Technology Corp."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "application",
+      "bom-ref": "cm2u51bsp:test-sample-component:samplecode",
+      "name": "CM2U51 SampleCode",
+      "version": "25bd6a5",
+      "supplier": {
+        "name": "Nuvoton Technology Corp.",
+        "url": [
+          "https://www.nuvoton.com"
+        ]
+      },
+      "purl": "pkg:generic/nuvoton/samplecode@25bd6a5",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9dc3d7c3d2745b8bf3f2acd3804aa56b7f38ad08f21d0eb002540c84562b24a6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "scope": "required",
+      "description": "Directory-level first-party BSP test-sample component included from test-sample scope path SampleCode/",
+      "properties": [
+        {
+          "name": "bsp:sbom-category",
+          "value": "test-sample"
+        },
+        {
+          "name": "bsp:path",
+          "value": "SampleCode/"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party"
+        },
+        {
+          "name": "bsp:component-granularity",
+          "value": "directory"
+        },
+        {
+          "name": "bsp:scope-policy-file",
+          "value": "test-sample-scope.yaml"
+        },
+        {
+          "name": "bsp:runtime-scope",
+          "value": "false"
+        },
+        {
+          "name": "bsp:included-in-product-firmware",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "type": "firmware",
+      "bom-ref": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=keil",
+      "group": "Nuvoton",
+      "name": "CM2U51 FMC_IAP LDROM Firmware - Keil",
+      "version": "25bd6a55",
+      "scope": "required",
+      "author": "Nuvoton Technology Corp.",
+      "supplier": {
+        "name": "Nuvoton Technology Corp."
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8174a77f0068f5a87164ffdd10cbe42634f6aa07115753b4c473d7dc67505241"
+        }
+      ],
+      "purl": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=keil",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "src_path",
+          "value": "SampleCode/StdDriver/FMC_IAP"
+        },
+        {
+          "name": "artifact_size_bytes",
+          "value": "2704"
+        },
+        {
+          "name": "integration",
+          "value": "sample_firmware_binary"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party-build-artifact"
+        },
+        {
+          "name": "bsp:source-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-status",
+          "value": "identified"
+        },
+        {
+          "name": "bsp:relationship-evidence",
+          "value": "SampleCode/StdDriver/FMC_IAP/KEIL/ap_image.s; SampleCode/StdDriver/FMC_IAP/KEIL/fmc_ap_main.uvprojx"
+        },
+        {
+          "name": "bsp:evidence-file",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:binary-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-source",
+          "value": "manual-build-closure-review"
+        },
+        {
+          "name": "bsp:binary-license-evidence",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:path",
+          "value": "SampleCode/StdDriver/FMC_IAP/KEIL/obj/fmc_ld_iap.bin"
+        },
+        {
+          "name": "bsp:toolchain",
+          "value": "Keil"
+        },
+        {
+          "name": "bsp:version-basis",
+          "value": "BSP source release identity; toolchain is a PURL qualifier"
+        },
+        {
+          "name": "bsp:source-commit",
+          "value": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6"
+        },
+        {
+          "name": "bsp:build-link-runtime-evidence",
+          "value": "Document/SBOM/components/TestSampleView/fmc-build-link-runtime-evidence.json"
+        },
+        {
+          "name": "bsp:runtime-verification-status",
+          "value": "not-reproduced; release blocker"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "SampleCode/StdDriver/FMC_IAP/KEIL/obj/fmc_ld_iap.bin"
+          }
+        ]
+      }
+    },
+    {
+      "type": "firmware",
+      "bom-ref": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=gcc",
+      "group": "Nuvoton",
+      "name": "CM2U51 FMC_IAP LDROM Firmware - GCC",
+      "version": "25bd6a55",
+      "scope": "required",
+      "author": "Nuvoton Technology Corp.",
+      "supplier": {
+        "name": "Nuvoton Technology Corp."
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b45a1ccb8981686794e456f272d8fd702e74cbef0d15d09160651c70f2e6fd01"
+        }
+      ],
+      "purl": "pkg:generic/nuvoton/cm2u51-fmc-iap-ldrom@25bd6a55?artifact=fmc_ld_iap.bin&toolchain=gcc",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "src_path",
+          "value": "SampleCode/StdDriver/FMC_IAP"
+        },
+        {
+          "name": "artifact_size_bytes",
+          "value": "2780"
+        },
+        {
+          "name": "integration",
+          "value": "sample_firmware_binary"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "first-party-build-artifact"
+        },
+        {
+          "name": "bsp:source-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-status",
+          "value": "identified"
+        },
+        {
+          "name": "bsp:relationship-evidence",
+          "value": "SampleCode/StdDriver/FMC_IAP/VSCode/FMC_IAP_APROM/ap_image_gcc.S; SampleCode/StdDriver/FMC_IAP/VSCode/FMC_IAP_LDROM/FMC_IAP_LDROM.cproject.yml"
+        },
+        {
+          "name": "bsp:evidence-file",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:binary-license",
+          "value": "Apache-2.0"
+        },
+        {
+          "name": "bsp:binary-license-source",
+          "value": "manual-build-closure-review"
+        },
+        {
+          "name": "bsp:binary-license-evidence",
+          "value": "Document/SBOM/components/TestSampleView/sca_fmc-iap-binaries.md"
+        },
+        {
+          "name": "bsp:path",
+          "value": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin"
+        },
+        {
+          "name": "bsp:toolchain",
+          "value": "GCC"
+        },
+        {
+          "name": "bsp:version-basis",
+          "value": "BSP source release identity; toolchain is a PURL qualifier"
+        },
+        {
+          "name": "bsp:source-commit",
+          "value": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6"
+        },
+        {
+          "name": "bsp:build-link-runtime-evidence",
+          "value": "Document/SBOM/components/TestSampleView/fmc-build-link-runtime-evidence.json"
+        },
+        {
+          "name": "bsp:runtime-verification-status",
+          "value": "not-reproduced; release blocker"
+        }
+      ],
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "SampleCode/StdDriver/FMC_IAP/VSCode/bin/fmc_ld_iap.bin"
+          }
+        ]
+      }
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/freertos-kernel@10.5.1?path=ThirdParty%2FFreeRTOS&source=vendored",
+      "name": "FreeRTOS-Kernel",
+      "version": "10.5.1",
+      "scope": "required",
+      "author": "Amazon Web Services, Inc. (FreeRTOS project)",
+      "supplier": {
+        "name": "Amazon Web Services, Inc."
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:generic/freertos-kernel@10.5.1",
+      "cpe": "cpe:2.3:o:amazon:freertos:10.5.1:*:*:*:*:*:*:*",
+      "description": "FreeRTOS Kernel 10.5.1 vendored for the CM2U51 FreeRTOS sample projects.",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1201905dbe6106d6498c6873b0df2daa092007742c09831158a1c6e18ec74d19"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/FreeRTOS/FreeRTOS-Kernel/tree/v10.5.1"
+        }
+      ],
+      "properties": [
+        {
+          "name": "src_path",
+          "value": "ThirdParty/FreeRTOS"
+        },
+        {
+          "name": "integration",
+          "value": "vendored_source"
+        },
+        {
+          "name": "freertos_kernel_version",
+          "value": "10.5.1"
+        },
+        {
+          "name": "bsp:component-origin",
+          "value": "third-party"
+        },
+        {
+          "name": "bsp:evidence-file",
+          "value": "Document/SBOM/components/TestSampleView/sca_freertos.md"
+        },
+        {
+          "name": "bsp:evidence-path",
+          "value": "ThirdParty/FreeRTOS"
+        },
+        {
+          "name": "bsp:version-evidence",
+          "value": "ThirdParty/FreeRTOS/Source/manifest.yml; ThirdParty/FreeRTOS/Source/sbom.spdx; ThirdParty/FreeRTOS/Source/include/FreeRTOS.h"
+        },
+        {
+          "name": "bsp:license-evidence",
+          "value": "ThirdParty/FreeRTOS/License/license.txt; ThirdParty/FreeRTOS/Source/sbom.spdx"
+        },
+        {
+          "name": "bsp:upstream-traceability",
+          "value": "Embedded SPDX document identifies upstream tag v10.5.1; upstream commit is not recorded in the vendored files."
+        },
+        {
+          "name": "bsp:component-hash-algorithm",
+          "value": "sha256-path-nul-content-nul-v1"
+        },
+        {
+          "name": "bsp:component-hash-file-count",
+          "value": "144"
+        },
+        {
+          "name": "bsp:component-hash-inventory",
+          "value": "Document/SBOM/aggregate-inventory/test-freertos-kernel.json"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "c8eaa6d3269cb586",
+      "dependsOn": [
+        "cm2u51bsp:test-sample-component:samplecode"
+      ]
+    }
+  ]
+}
