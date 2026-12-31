@@ -2,7 +2,7 @@
 
 These repository-current source-review artifacts were generated from scan source
 `25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6` at generation commit
-`25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6`. Product and Test Sample BOMs are
+`c6e023c4e67474985a5dd08b227c2ebaefa29fd8`. Product and Test Sample BOMs are
 CycloneDX 1.6. They are not a formal release or distribution package; release and
 distribution commits remain null.
 

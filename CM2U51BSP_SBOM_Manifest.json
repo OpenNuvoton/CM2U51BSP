@@ -8,10 +8,10 @@
     "version": "25bd6a55",
     "releaseIdentifierSource": "git describe --tags --always --long --abbrev=8 --dirty",
     "gitDescribe": "25bd6a55",
-    "gitCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
-    "sourceTreeState": "dirty",
+    "gitCommit": "c6e023c4e67474985a5dd08b227c2ebaefa29fd8",
+    "sourceTreeState": "clean",
     "scanSourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
-    "generationCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "generationCommit": "c6e023c4e67474985a5dd08b227c2ebaefa29fd8",
     "releaseCommit": null,
     "distributionCommit": null,
     "repositoryArtifactState": "current source-review artifacts; release and distribution are not asserted"
@@ -241,14 +241,14 @@
   "lifecycle": {
     "state": "current-source-review",
     "scanSourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
-    "generationCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "generationCommit": "c6e023c4e67474985a5dd08b227c2ebaefa29fd8",
     "releaseCommit": null,
     "distributionCommit": null,
     "formalR48SourceUnchanged": true
   },
   "artifactDistribution": {
     "scanSourceCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
-    "generationCommit": "25bd6a55e53735ce897fb5b8b2dbd612dad4d9f6",
+    "generationCommit": "c6e023c4e67474985a5dd08b227c2ebaefa29fd8",
     "futureReleaseCommit": null,
     "futureDistributionCommit": null,
     "formalReleaseId": null,
